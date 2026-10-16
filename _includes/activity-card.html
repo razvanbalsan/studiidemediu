@@ -1,0 +1,17 @@
+<article class="activity-card">
+  {% if activity.image %}
+  <a class="activity-card-image" href="{{ activity.url | relative_url }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ activity.image | relative_url }}" alt="" loading="lazy" width="720" height="480">
+  </a>
+  {% endif %}
+  <div class="activity-card-body">
+    <div class="activity-meta">
+      <time datetime="{{ activity.date | date: '%Y-%m-%d' }}">{{ activity.date | date: '%d.%m.%Y' }}</time>
+      {% if activity.category %}<span class="activity-category">{{ activity.category | escape }}</span>{% endif %}
+    </div>
+    <h3><a href="{{ activity.url | relative_url }}">{{ activity.title | escape }}</a></h3>
+    {% if activity.location %}<p class="activity-location">{{ activity.location | escape }}</p>{% endif %}
+    <p>{{ activity.description | default: activity.excerpt | strip_html | truncate: 200 | escape }}</p>
+    <a class="activity-read-more" href="{{ activity.url | relative_url }}">Citește activitatea <span aria-hidden="true">&rarr;</span><span class="activity-sr-only">: {{ activity.title | escape }}</span></a>
+  </div>
+</article>

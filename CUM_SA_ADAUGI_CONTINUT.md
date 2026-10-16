@@ -1,5 +1,15 @@
 # Ghid: Cum să adaugi conținut nou
 
+## Activități / Newsfeed
+
+1. Copiază `_activitati/TEMPLATE.md` într-un fișier nou, de exemplu `_activitati/monitorizare-teren.md`.
+2. Completează `title`, `date` (YYYY-MM-DD), `description` și conținutul Markdown cu informații reale.
+3. Opțional, completează `category`, `location`, `image` și `image_alt`. Elimină câmpurile de imagine dacă nu ai o fotografie potrivită.
+4. Schimbă `published: false` în `published: true` pentru publicare. Păstrează șablonul original ca draft.
+5. Activitatea apare automat pe `/activitati/`, iar cele mai recente trei apar pe prima pagină. Intrările cu o dată viitoare nu apar în feed până când site-ul este reconstruit la data respectivă sau după aceasta.
+
+Rulează `bundle exec jekyll serve` și verifică `http://localhost:4000/activitati/`, prima pagină și articolul înainte de publicare.
+
 ## 📢 Adăugare Anunț Nou
 
 ### Pași simpli:

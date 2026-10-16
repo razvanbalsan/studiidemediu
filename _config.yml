@@ -48,6 +48,9 @@ exclude:
 
 # Collections
 collections:
+  activitati:
+    output: true
+    permalink: /activitati/:name/
   proiecte:
     output: true
     permalink: /proiecte/:name/
@@ -60,6 +63,11 @@ collections:
 
 # Default front matter
 defaults:
+  - scope:
+      path: ""
+      type: "activitati"
+    values:
+      layout: "activitate"
   - scope:
       path: ""
       type: "pages"

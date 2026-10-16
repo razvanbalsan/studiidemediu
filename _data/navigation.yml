@@ -24,6 +24,8 @@ main:
     url: /proiecte/
   - title: Echipa
     url: /echipa/
+  - title: Activități
+    url: /activitati/
   - title: Anunturi
     url: /anunturi/
   - title: Linkuri Utile

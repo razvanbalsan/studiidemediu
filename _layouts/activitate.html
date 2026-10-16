@@ -1,0 +1,15 @@
+---
+layout: page
+---
+<article class="activity-detail">
+  <div class="activity-meta">
+    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time>
+    {% if page.category %}<span class="activity-category">{{ page.category | escape }}</span>{% endif %}
+    {% if page.location %}<span>{{ page.location | escape }}</span>{% endif %}
+  </div>
+  {% if page.image %}
+  <img class="activity-cover" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="800">
+  {% endif %}
+  <div class="activity-body">{{ content }}</div>
+  <a class="btn btn-outline" href="{{ '/activitati/' | relative_url }}">&larr; Toate activitățile</a>
+</article>

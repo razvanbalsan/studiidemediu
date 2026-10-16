@@ -1,0 +1,26 @@
+.activity-section { padding: $spacing-xxl 0; background: $color-white; }
+.activity-section-heading { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.activity-section-heading h2 { margin: 0; }
+.activity-intro { max-width: 740px; margin-bottom: 2.5rem; font-size: 1.15rem; }
+.activity-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.activity-card { background: $color-white; border: 1px solid #dce5e6; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.activity-card-image { display: block; overflow: hidden; }
+.activity-card-image img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.activity-card-body { padding: 1.75rem; display: flex; flex-direction: column; flex: 1; }
+.activity-card h3 { font-size: 1.4rem; margin: 1rem 0; overflow-wrap: anywhere; }
+.activity-card h3 a { color: $color-secondary; }
+.activity-meta { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem; font-size: .9rem; color: #506168; }
+.activity-category { background: #e5f5f3; color: #17615a; padding: .25rem .7rem; border-radius: 20px; }
+.activity-location { color: #506168; font-size: .95rem; }
+.activity-read-more { margin-top: auto; padding-top: 1rem; font-weight: 700; }
+.activity-read-more, .activity-section-heading > a { color: #007c83; }
+.activity-feed a:focus-visible, .activity-section a:focus-visible { outline: 3px solid #007c83; outline-offset: 4px; }
+.activity-empty { padding: 3rem 1.5rem; background: #edf5f4; border-radius: 12px; text-align: center; }
+.activity-empty h3 { margin-top: 0; }
+.activity-empty p { max-width: 580px; margin: 0 auto 1.5rem; }
+.activity-detail { max-width: 860px; margin: auto; }
+.activity-cover { width: 100%; height: auto; border-radius: 12px; margin: 2rem 0; }
+.activity-body { margin: 2rem 0 3rem; overflow-wrap: anywhere; }
+.activity-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: $breakpoint-lg) { .activity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .activity-grid { grid-template-columns: minmax(0, 1fr); } .activity-section { padding: 3rem 0; } }

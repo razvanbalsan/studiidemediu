@@ -70,6 +70,16 @@ layout: default
 </section>
 
 <!-- Announcements Section -->
+<section class="activity-section" aria-labelledby="latest-activities-title">
+  <div class="container">
+    <div class="activity-section-heading">
+      <h2 id="latest-activities-title">Din activitatea noastră</h2>
+      <a href="{{ '/activitati/' | relative_url }}">Toate activitățile &rarr;</a>
+    </div>
+    {% include activity-feed.html limit=3 %}
+  </div>
+</section>
+
 {% assign recent_anunturi = site.anunturi | sort: 'date' | reverse | limit: 3 %}
 {% if recent_anunturi.size > 0 %}
 <section class="anunturi-section">
