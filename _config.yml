@@ -18,6 +18,9 @@ phone: "0264 410 071"
 mobile: "0744 826 619"
 address: "Strada Baladei Nr. 35, Cluj Napoca, Cluj, Romania"
 
+# Platforma AI a companiei (linkurile și câmpul de întrebare)
+ai_url: "https://studiidemediu.ai"
+
 # Social Media
 twitter_username: ""
 github_username: ""
@@ -45,6 +48,8 @@ exclude:
   - old_website/
   - README.md
   - CLAUDE.md
+  - CUM_SA_ADAUGI_CONTINUT.md
+  - scripts/
 
 # Collections
 collections:
@@ -63,6 +68,10 @@ collections:
 
 # Default front matter
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-studiidemediu.jpg
   - scope:
       path: ""
       type: "activitati"

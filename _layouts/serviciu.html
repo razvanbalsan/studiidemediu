@@ -1,19 +1,19 @@
 ---
 layout: default
 ---
-<article class="serviciu">
-  <header class="serviciu-header">
-    <div class="container">
-      <h1 class="serviciu-title">{{ page.title }}</h1>
-      {% if page.excerpt %}
-        <p class="serviciu-excerpt">{{ page.excerpt }}</p>
-      {% endif %}
+{% assign svc = site.data.services | where: 'url', page.url | first %}
+<article>
+  <header class="head pic"><div class="wrap">
+    <div>
+      <a class="back" href="{{ '/servicii/' | relative_url }}">Servicii</a>
+      <h1>{{ page.title }}</h1>
+      {% if page.excerpt %}<p>{{ page.excerpt | strip_html }}</p>{% endif %}
     </div>
-  </header>
-
-  <div class="serviciu-content">
-    <div class="container">
-      {{ content }}
-    </div>
-  </div>
+    {% if svc %}{% include img.html name=svc.image alt=svc.alt sizes="(max-width:900px) 100vw, 560px" eager=true %}{% endif %}
+  </div></header>
+  <div class="wrap body prose">{{ content }}</div>
+  <nav class="wrap others" aria-label="Alte servicii">
+    <h2>Alte servicii</h2>
+    <ul>{% for s in site.data.services %}{% if s.url != page.url %}<li><a href="{{ s.url | relative_url }}">{{ s.title }}{% include arrow.html %}</a></li>{% endif %}{% endfor %}</ul>
+  </nav>
 </article>

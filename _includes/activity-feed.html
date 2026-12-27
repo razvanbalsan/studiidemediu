@@ -1,21 +1,11 @@
 {% assign activities = site.activitati | where_exp: 'item', 'item.published != false' | sort: 'date' | reverse %}
 {% assign today = site.time | date: '%Y-%m-%d' %}
 {% assign shown = 0 %}
-<div class="activity-grid">
-  {% for activity in activities %}
-    {% assign activity_date = activity.date | date: '%Y-%m-%d' %}
-    {% if activity_date <= today %}
-      {% if include.limit == nil or shown < include.limit %}
-        {% include activity-card.html %}
-        {% assign shown = shown | plus: 1 %}
-      {% endif %}
-    {% endif %}
-  {% endfor %}
-</div>
-{% if shown == 0 %}
-<div class="activity-empty">
+{% capture cards %}{% for activity in activities %}{% assign activity_date = activity.date | date: '%Y-%m-%d' %}{% if activity_date <= today %}{% if include.limit == nil or shown < include.limit %}{% include activity-card.html %}{% assign shown = shown | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
+{% if shown > 0 %}<ul class="cards">{{ cards }}</ul>{% else %}
+<div class="empty">
   <h3>Povești din activitatea noastră</h3>
   <p>Aici vom publica noutăți despre proiectele, ieșirile pe teren și inițiativele echipei noastre.</p>
-  <a class="btn btn-outline" href="{{ '/proiecte/' | relative_url }}">Descoperă proiectele noastre</a>
+  <a class="btn" href="{{ '/proiecte/' | relative_url }}">Descoperă proiectele noastre</a>
 </div>
 {% endif %}

@@ -1,5 +1,6 @@
 ---
 layout: serviciu
+ask: "Ex.: Ce studii de mediu cere un proiect de infrastructură?"
 title: LIDAR
 permalink: /servicii/lidar/
 excerpt: Sistemul de scanare 3D și fotogrametrie este format din echipamentele de ultimă generație disponibile la ora actuală, fiind poate unul dintre cele mai moderne din România.

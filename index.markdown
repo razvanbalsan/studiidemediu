@@ -5,61 +5,31 @@ body_class: home
 description: "Experți în consultanță de mediu din 2001. Studii impact, monitorizare biodiversitate, aerofotogrametrie drone, LIDAR, GIS. Peste 1000 proiecte finalizate."
 keywords: "studii de mediu, consultanță mediu, evaluare impact mediu, monitorizare biodiversitate, aerofotogrametrie, LIDAR, GIS, documentații mediu, Cluj-Napoca, România"
 
-# carousel_images:
-#   - src: /assets/images/studii-de-mediu-2.webp
-#     alt: Monitorizare studii de mediu
-#     caption: Acțiune de monitorizare în cadrul proiectului Tronson Caransebes-Lugoj-CFR
-#   - src: /assets/images/studii-de-mediu-3.webp
-#     alt: Studii de mediu
-#     caption: Scanări UAV pentru evaluarea stării inițiale a habitatelor
-#   - src: /assets/images/studii-de-mediu-5.webp
-#     alt: Expertiză mediu
-#     caption: Aerofotograme și observații de teren pentru strategii de reducere a impactului
+no_ask: true
 
-video_title: Experți în Consultanță de Mediu
+hero_title: Studii de mediu, de la teren la aviz
+hero_text: Suntem experți în consultanță de mediu din 2001. Am reglementat peste 1000 de proiecte la nivel național.
+
+# Exemple care completează câmpul de întrebare, separate prin |
+ask_examples: "Ce este autorizația de mediu și când am nevoie de ea?|Ce procedură de mediu are un parc fotovoltaic?"
+
+facts:
+  - value: "1000+"
+    label: proiecte reglementate pe linie de mediu
+  - value: "2001"
+    label: anul în care am început
+  - value: "50.000+"
+    label: intrări în baza proprie de date de biodiversitate
+  - value: "ISO"
+    label: certificare 9001 și 14001
+
 video_text: >
   De la înființarea companiei în 2001, ne-am dedicat parcurgerii celor mai complexe tematici
   de mediu, reglementând peste 1000 de proiecte la nivel național. Beneficiem de o puternică
   echipă de experți cu înaltă pregătire profesională în științe naturale și integrăm tehnici
   inovative de vârf - de la aerofotogrametrie și tehnologie UAV la modelare GIS și LIDAR -
-  pentru a oferi cele mai precise soluții de dezvoltare durabilă, transpînând în fapt
+  pentru a oferi cele mai precise soluții de dezvoltare durabilă, transpunând în fapt
   concepte teoretice desprinse din știința ecologiei aplicate.
 
-gallery_images:
-  - thumb: /assets/images/studii-de-mediu-2.webp
-    full: /assets/images/studii-de-mediu-2.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-3.webp
-    full: /assets/images/studii-de-mediu-3.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-5.webp
-    full: /assets/images/studii-de-mediu-5.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-6.webp
-    full: /assets/images/studii-de-mediu-6.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-7.webp
-    full: /assets/images/studii-de-mediu-7.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-8.webp
-    full: /assets/images/studii-de-mediu-8.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-9.webp
-    full: /assets/images/studii-de-mediu-9.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-10.webp
-    full: /assets/images/studii-de-mediu-10.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-11.webp
-    full: /assets/images/studii-de-mediu-11.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-12.webp
-    full: /assets/images/studii-de-mediu-12.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-14.webp
-    full: /assets/images/studii-de-mediu-14.webp
-    alt: Studii de mediu
-  - thumb: /assets/images/studii-de-mediu-15.webp
-    full: /assets/images/studii-de-mediu-15.webp
-    alt: Studii de mediu
+gallery: [2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15]
 ---

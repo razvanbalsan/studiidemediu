@@ -10,6 +10,14 @@
 
 Rulează `bundle exec jekyll serve` și verifică `http://localhost:4000/activitati/`, prima pagină și articolul înainte de publicare.
 
+Secțiunile „Din activitatea noastră” și „Anunțuri” apar pe prima pagină numai când există cel puțin o intrare publicată.
+
+## Fotografii
+
+1. Pune originalul în `assets/images/`.
+2. Rulează `python3 scripts/optimize-images.py nume-fisier` (fără extensie).
+3. Folosește `{% include img.html name="nume-fisier" alt="Descriere" %}`.
+
 ## 📢 Adăugare Anunț Nou
 
 ### Pași simpli:

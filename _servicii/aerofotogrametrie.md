@@ -1,5 +1,6 @@
 ---
 layout: serviciu
+ask: "Ex.: Am nevoie de aprobări pentru zboruri cu drona în arii protejate?"
 title: Aerofotogrametrie
 permalink: /servicii/aerofotogrametrie/
 excerpt: Servicii de aerofotogrametrie de înaltă rezoluție utilizând tehnologie drone de ultimă generație

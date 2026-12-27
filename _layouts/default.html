@@ -2,57 +2,27 @@
 <html lang="ro">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  
-  <!-- Security Headers -->
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
-  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
-  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07291f">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  
   {% if page.keywords %}<meta name="keywords" content="{{ page.keywords }}">{% endif %}
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="{{ '/assets/images/USI-LOGO-BIG-TEXT.png' | absolute_url }}">
-  <link rel="apple-touch-icon" href="{{ '/assets/images/USI-LOGO-BIG-TEXT.png' | absolute_url }}">
-
-  <!-- Preload Critical CSS -->
-  <link rel="preload" href="{{ '/assets/css/main.css' | relative_url }}" as="style">
-  
-  <!-- Preload Critical Images for LCP -->
-  {% if page.layout == 'home' %}
-  <link rel="preload" href="{{ '/assets/images/USI-LOGO-BIG-TEXT.webp' | relative_url }}" as="image" type="image/webp">
-  <link rel="preload" href="{{ '/assets/images/usi-studii-de-mediu-intro-fundal.webp' | relative_url }}" as="image" type="image/webp">
-  {% endif %}
-
-  <!-- Google Fonts - Load asynchronously -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;600;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Roboto:wght@400;500;600;700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
-  </noscript>
-
-  <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-  
-  <!-- Preload Minified JavaScript -->
-  <link rel="preload" href="{{ '/assets/js/main.min.js' | relative_url }}" as="script">
-
+  <link rel="preload" href="{{ '/assets/fonts/source-serif-4-600.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/source-sans-3.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  {% capture css %}{% include site.scss %}{% endcapture %}<style>{{ css | scssify | strip }}</style>
+  <script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":"{{ site.ai_url }}/*"},"eagerness":"moderate"}]}</script>
+  <link rel="icon" type="image/webp" href="{{ '/assets/images/opt/usi-logo-big-192.webp' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/images/USI-LOGO-BIG-TEXT.png' | relative_url }}">
   {% feed_meta %}
   {% seo %}
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":{{ site.title | jsonify }},"alternateName":"USI","url":{{ site.url | jsonify }},"foundingDate":"2001","email":{{ site.email | jsonify }},"telephone":"+40264410071","address":{"@type":"PostalAddress","streetAddress":"Strada Baladei Nr. 35","addressLocality":"Cluj-Napoca","addressRegion":"Cluj","addressCountry":"RO"},"sameAs":["{{ site.ai_url }}","https://liana.bio"]}</script>
 </head>
-<body class="{{ page.body_class }}">
+<body{% if page.body_class %} class="{{ page.body_class }}"{% endif %}>
   {% include header.html %}
-
-  <main class="main-content">
+  <main id="continut">
     {{ content }}
   </main>
-
+  {% unless page.no_ask %}{% include ask-band.html %}{% endunless %}
   {% include footer.html %}
-
-  <!-- Minified JavaScript with defer for better mobile performance -->
-  <script src="{{ '/assets/js/main.min.js' | relative_url }}" defer></script>
+  <script>{% include site.js %}</script>
 </body>
 </html>

@@ -1,0 +1,4 @@
+{% assign current = site.proiecte | where_exp: "item", "item.status == 'in-desfasurare' or item.status == 'in-pregatire' or item.status == 'consultare-publica'" | sort: 'status' %}
+{% if current.size > 0 %}
+<ul class="rows">{% for p in current %}<li><h3><a href="{{ p.url | relative_url }}">{{ p.title }}</a><small>{{ site.data.labels[p.category] | default: p.category }}{% if p.location %} · {{ p.location }}{% endif %}</small></h3><p>{{ p.excerpt | strip_html }}</p><span class="status {{ p.status }}">{{ site.data.labels[p.status] | default: p.status }}</span></li>{% endfor %}</ul>
+{% else %}<p>Nu există proiecte curente în derulare. Verificați secțiunea portofoliu pentru proiectele noastre finalizate.</p>{% endif %}
