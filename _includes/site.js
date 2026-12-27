@@ -31,7 +31,7 @@ if (!HTMLScriptElement.supports?.('speculationrules')) {
   const seen = new Set([location.pathname]);
   const warm = e => {
     const a = e.target.closest?.('a[href]');
-    if (!a || a.origin !== location.origin || seen.has(a.pathname) || a.pathname.startsWith('/assets/')) return;
+    if (a?.origin !== location.origin || seen.has(a.pathname) || a.pathname.startsWith('/assets/')) return;
     seen.add(a.pathname);
     document.head.append(Object.assign(document.createElement('link'), { rel: 'prefetch', href: a.pathname }));
   };
