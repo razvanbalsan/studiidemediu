@@ -4,7 +4,7 @@
 {% capture cards %}{% for activity in activities %}{% assign activity_date = activity.date | date: '%Y-%m-%d' %}{% if activity_date <= today %}{% if include.limit == nil or shown < include.limit %}<li>{% include activity-card.html %}</li>{% assign shown = shown | plus: 1 %}{% endif %}{% endif %}{% endfor %}{% endcapture %}
 {% if shown > 0 %}<ul class="cards">{{ cards }}</ul>{% else %}
 <div class="empty">
-  <h3>Povești din activitatea noastră</h3>
+  <h2>Povești din activitatea noastră</h2>
   <p>Aici vom publica noutăți despre proiectele, ieșirile pe teren și inițiativele echipei noastre.</p>
   <a class="btn" href="{{ '/proiecte/' | relative_url }}">Descoperă proiectele noastre</a>
 </div>

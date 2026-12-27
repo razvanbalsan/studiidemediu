@@ -206,7 +206,7 @@ dialog :focus-visible{outline-color:var(--lime);border-radius:50%}
 .tags span,.tags time{margin-right:12px}.head .tags>*{margin:0}
 .cards .tags{font-size:15px;color:var(--mute);margin-bottom:6px}
 .empty{background:var(--soft);border-radius:24px;padding:clamp(28px,5vw,56px);max-width:none}
-.empty h3{margin-top:0}
+.empty h2{margin-top:0}
 .contact{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin:40px 0 0}
 .contact div{border-top:2px solid var(--pine);padding-top:16px}
 .contact dt{font:600 21px var(--serif);color:var(--forest);margin-bottom:8px}
