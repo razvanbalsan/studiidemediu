@@ -1,15 +1,14 @@
 ---
-layout: page
+layout: default
 ---
-<article class="activity-detail">
-  <div class="activity-meta">
-    <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time>
-    {% if page.category %}<span class="activity-category">{{ page.category | escape }}</span>{% endif %}
-    {% if page.location %}<span>{{ page.location | escape }}</span>{% endif %}
+<article>
+  <header class="head"><div class="wrap">
+    <a class="back" href="{{ '/activitati/' | relative_url }}">Activități</a>
+    <h1>{{ page.title }}</h1>
+    <p class="tags"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time>{% if page.category %}<span>{{ page.category | escape }}</span>{% endif %}{% if page.location %}<span>{{ page.location | escape }}</span>{% endif %}</p>
+  </div></header>
+  <div class="wrap body prose">
+    {% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="800">{% endif %}
+    {{ content }}
   </div>
-  {% if page.image %}
-  <img class="activity-cover" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" width="1200" height="800">
-  {% endif %}
-  <div class="activity-body">{{ content }}</div>
-  <a class="btn btn-outline" href="{{ '/activitati/' | relative_url }}">&larr; Toate activitățile</a>
 </article>

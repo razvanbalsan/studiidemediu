@@ -79,16 +79,7 @@ LIANA.BIO completează perfect serviciile pe care le oferim:
 
 Descoperă puterea LIANA.BIO și simplifică-ți activitatea de documentare și analiză a datelor de mediu.
 
-<div style="text-align: center; margin: 3rem 0;">
-  <a href="https://liana.bio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" style="display: inline-flex; align-items: center; gap: 0.5rem; font-size: 1.1rem; padding: 1rem 2rem;">
-    <svg style="width: 1.5rem; height: 1.5rem;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-      <polyline points="15 3 21 3 21 9"></polyline>
-      <line x1="10" y1="14" x2="21" y2="3"></line>
-    </svg>
-    Accesează LIANA.BIO
-  </a>
-</div>
+<p><a class="btn lime" href="https://liana.bio" target="_blank" rel="noopener noreferrer">Accesează LIANA.BIO</a></p>
 
 ---
 

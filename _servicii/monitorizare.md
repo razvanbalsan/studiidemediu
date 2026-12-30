@@ -1,5 +1,6 @@
 ---
 layout: serviciu
+ask: "Ex.: Ce obligații de monitorizare am după acordul de mediu?"
 title: Monitorizare
 permalink: /servicii/monitorizare/
 excerpt: Servicii profesionale de monitorizare a factorilor de mediu și biodiversității, utilizând echipamente moderne și metode de lucru conforme cu standardele internaționale.

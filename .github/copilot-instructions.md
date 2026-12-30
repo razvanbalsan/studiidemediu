@@ -35,14 +35,21 @@ Jekyll-based static website for studiidemediu.ro (UNITATEA DE SUPORT PENTRU INTE
 - `serviciu.html` - Service detail page with excerpt display
 
 ### Styling Architecture
-- Main entry: [assets/css/main.scss](assets/css/main.scss) imports all partials
-- Design system in [_sass/_variables.scss](_sass/_variables.scss):
-  - Primary color: `#c19434` (gold/brass)
-  - Secondary: `#34421e` (dark green)
-  - Typography: Lato (body), Roboto (headings), Roboto Condensed
-  - Container max-width: `1340px`
-- Modular SCSS: `_base`, `_header`, `_footer`, `_hero`, `_sections`, `_anunturi`
-submenu with current projects
+- One stylesheet, [_includes/site.scss](_includes/site.scss), compiled with `scssify` and inlined in `<head>` by `default.html`. There is no external CSS file.
+- Colours and fonts match studiidemediu.ai (forest `#07291f`, lime `#bef264`, soft `#eff6e8`, Source Serif 4 / Source Sans 3). Use the CSS variables at the top of the file.
+- Fonts are self-hosted subsets in `assets/fonts/` (Latin + Romanian). Nothing loads from Google.
+- One script, [_includes/site.js](_includes/site.js), inlined at the end of `<body>`.
+
+### Images
+- Use `{% include img.html name="studii-de-mediu-7" alt="..." %}`. It serves AVIF/WebP at several widths from `assets/images/opt/`.
+- To add a photo: put the original in `assets/images/`, run `python3 scripts/optimize-images.py <name>`, commit the generated files and `_data/images.yml`.
+
+### studiidemediu.ai integration
+- `ai_url` in `_config.yml` is the only place the address is set.
+- [_includes/ask.html](_includes/ask.html) sends the question to `/trial#q=...`. The fragment never reaches a server log; the app prefills the field and the visitor sends it.
+- `ask:` in a page's front matter sets the example question shown on that page. `no_ask: true` hides the band.
+- Service cards: `_data/services.yml`. Texts for status and category codes: `_data/labels.yml`.
+
 ### Navigation
 Centralized in [_data/navigation.yml](_data/navigation.yml) with support for two-level nested menus (e.g., Servicii submenu, Proiecte Noi submenu)
 
@@ -76,9 +83,7 @@ bundle exec jekyll build # Static build to _site/
 - For "Proiecte Noi" section: Add `.markdown` file to `proiecte-noi/` AND update [_data/navigation.yml](_data/navigation.yml) submenu
 
 ### Styling Changes
-- Global variables: Edit [_sass/_variables.scss](_sass/_variables.scss)
-- Component-specific: Edit corresponding partial (e.g., `_anunturi.scss` for announcement styling)
-- Sass compilation is automatic via Jekyll with `style: compressed`
+- Edit [_includes/site.scss](_includes/site.scss)
 
 ### Navigation Changes
 Edit [_data/navigation.yml](_data/navigation.yml) only - navigation is rendered from this single source in `header.html`
@@ -87,7 +92,7 @@ Edit [_data/navigation.yml](_data/navigation.yml) only - navigation is rendered 
 
 - **Accessibility**: Use semantic HTML, include alt text for images, maintain WCAG AA contrast ratios
 - **Responsive**: Mobile-first approach, test at multiple breakpoints
-- **Brand consistency**: Use defined color variables (`$color-primary`, `$color-secondary`), not hex codes directly
+- **Brand consistency**: Use the CSS variables in `_includes/site.scss`, not hex codes directly
 - **Icons**: Inline SVG with stroke-based styling for consistency
 
 ## Important Constraints

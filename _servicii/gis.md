@@ -1,5 +1,6 @@
 ---
 layout: serviciu
+ask: "Ex.: Cum aflu dacă terenul meu este într-un sit Natura 2000?"
 title: Modelare GIS
 permalink: /servicii/gis/
 excerpt: Am fost printre primii care recunoscând valoarea tehnologiei GIS, am aplicat în evaluarea de mediu modele de analiză avansată, portofoliul nostru în acest domeniu fiind extrem de vast.

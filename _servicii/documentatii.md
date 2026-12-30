@@ -1,5 +1,6 @@
 ---
 layout: serviciu
+ask: "Ex.: Când este obligatoriu raportul privind impactul asupra mediului?"
 title: Documentații Tehnice și Procedurale
 permalink: /servicii/documentatii/
 excerpt: Servicii complete de documentații tehnice și procedurale pentru proiecte de infrastructură și dezvoltare, asigurând conformitatea cu legislația de mediu în vigoare.

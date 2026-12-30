@@ -1,0 +1,10 @@
+{%- comment -%} Câmpul de întrebare care deschide studiidemediu.ai cu textul completat. Parametri: id, label, placeholder, chips {%- endcomment -%}
+<form class="ask" action="{{ site.ai_url }}/trial" data-ask>
+  <label for="{{ include.id }}">{{ include.label | default: "Întreabă asistentul AI despre legislația de mediu" }}</label>
+  <div class="ask-row">
+    <input id="{{ include.id }}" type="text" maxlength="500" autocomplete="off" enterkeyhint="go" placeholder="{{ include.placeholder | default: 'Ex.: Am nevoie de autorizație de mediu pentru o spălătorie auto?' | escape }}">
+    <button class="btn lime" type="submit"><span>Întreabă</span>{% include arrow.html %}</button>
+  </div>
+  {% if include.chips %}<div class="chips" aria-label="Exemple de întrebări">{% assign qs = include.chips | split: '|' %}{% for q in qs %}<button type="button">{{ q }}</button>{% endfor %}</div>{% endif %}
+  <p class="fine">Se deschide pe studiidemediu.ai. Răspuns generat de AI, cu surse: informație, nu consultanță juridică.</p>
+</form>

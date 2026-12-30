@@ -1,36 +1,31 @@
+# Meniul principal. "submenu" creează un meniu derulant; restul sunt linkuri simple.
 main:
-  - title: Acasa
-    url: /
-  - title: Despre noi
-    url: /despre-noi/
-  - title: LIANA.BIO
-    url: /liana-bio/
   - title: Servicii
     url: /servicii/
     submenu:
-      - title: Documentatii Tehnice si Procedurale
-        url: /servicii/documentatii/
-      - title: Monitorizare
-        url: /servicii/monitorizare/
-      - title: Aerofotogrametrie
-        url: /servicii/aerofotogrametrie/
-      - title: LIDAR
-        url: /servicii/lidar/
-      - title: Modelare GIS
-        url: /servicii/gis/
-      - title: Macrofotografie
-        url: /servicii/macrofotografie/
+      - { title: Toate serviciile, url: /servicii/ }
+      - { title: Documentații Tehnice și Procedurale, url: /servicii/documentatii/ }
+      - { title: Monitorizare, url: /servicii/monitorizare/ }
+      - { title: Aerofotogrametrie, url: /servicii/aerofotogrametrie/ }
+      - { title: LIDAR, url: /servicii/lidar/ }
+      - { title: Modelare GIS, url: /servicii/gis/ }
+      - { title: Macrofotografie, url: /servicii/macrofotografie/ }
   - title: Proiecte
     url: /proiecte/
-  - title: Echipa
-    url: /echipa/
-  - title: Activități
-    url: /activitati/
-  - title: Anunturi
+  - title: Companie
+    url: /despre-noi/
+    submenu:
+      - { title: Despre noi, url: /despre-noi/ }
+      - { title: Echipa, url: /echipa/ }
+      - { title: Activități, url: /activitati/ }
+      - { title: Galerie, url: /galerie/ }
+      - { title: Linkuri utile, url: /linkuri/ }
+  - title: Platforme
+    url: /liana-bio/
+    submenu:
+      - { title: studiidemediu.ai, url: "https://studiidemediu.ai/", note: Asistent AI pentru legislația de mediu }
+      - { title: LIANA.BIO, url: /liana-bio/, note: Date de teren și biodiversitate }
+  - title: Anunțuri
     url: /anunturi/
-  - title: Linkuri Utile
-    url: /linkuri/
-  - title: Galerie
-    url: /galerie/
   - title: Contact
     url: /contact/

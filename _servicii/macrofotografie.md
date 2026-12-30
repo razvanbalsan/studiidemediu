@@ -1,5 +1,6 @@
 ---
 layout: serviciu
+ask: "Ex.: Ce specii sunt strict protejate în România?"
 title: Macrofotografie
 permalink: /servicii/macrofotografie/
 excerpt: Servicii profesionale de macrofotografie pentru documentare științifică și evaluare biodiversitate pentru capturarea detaliilor la nivel microscopic.

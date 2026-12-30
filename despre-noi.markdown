@@ -2,7 +2,8 @@
 layout: page
 title: Despre Noi
 permalink: /despre-noi/
-subtitle: Experti in consultanta de mediu din 2001
+subtitle: Experți în consultanță de mediu din 2001
+wide: true
 description: "Peste 20 ani de experiență în consultanță de mediu. Peste 1000 de proiecte reglementate, echipă de 15 experți, tehnologii inovatoare: drone, LIDAR, GIS."
 keywords: "consultanță mediu România, evaluatori atestați mediu, studii impact mediu, certificare ISO 9001, ISO 14001, echipă experți mediu"
 ---
@@ -119,7 +120,7 @@ Ca o măsură de reintegrare în circuitele naturale și redobândire a funcțio
 <div class="timeline-item" markdown="1">
 <div class="timeline-year">2000</div>
 <div class="timeline-content">
-<img src="/assets/images/about-2000.png" alt="Primii pași în aerofotogrametrie - 2000">
+{% include img.html name="about-2000" alt="Primii pași în aerofotogrametrie - 2000" sizes="150px" %}
 <h3>Primii pași în aerofotogrametrie</h3>
 <p>Începem explorarea tehnicilor de fotografiere aeriană pentru studii de mediu, folosind mijloace convenționale de fotografie aeriană.</p>
 </div>
@@ -144,7 +145,7 @@ Ca o măsură de reintegrare în circuitele naturale și redobândire a funcțio
 <div class="timeline-item" markdown="1">
 <div class="timeline-year">2009</div>
 <div class="timeline-content">
-<img src="/assets/images/about-2009.png" alt="Prototip al primei drone dezvoltate - 2009">
+{% include img.html name="about-2009" alt="Prototip al primei drone dezvoltate - 2009" sizes="150px" %}
 <h3>Prototip al primei drone dezvoltate</h3>
 <p>Investim în tehnologie de vârf, dezvoltând primul nostru prototip de dronă pentru aerofotogrametrie și studii de teren avansate.</p>
 </div>
@@ -161,7 +162,7 @@ Ca o măsură de reintegrare în circuitele naturale și redobândire a funcțio
 <div class="timeline-item" markdown="1">
 <div class="timeline-year">2016</div>
 <div class="timeline-content">
-<img src="/assets/images/about-2016.png" alt="Aerofotogramă de înaltă rezoluție - 2016">
+{% include img.html name="about-2016" alt="Aerofotogramă de înaltă rezoluție - 2016" sizes="150px" %}
 <h3>Aerofotogramă de înaltă rezoluție</h3>
 <p>Atingem noi standarde în calitatea datelor colectate, producând aerofotograme de înaltă rezoluție pentru studii complexe de mediu și biodiversitate.</p>
 </div>
@@ -179,9 +180,9 @@ Ca o măsură de reintegrare în circuitele naturale și redobândire a funcțio
 <div class="timeline-year">Prezent</div>
 <div class="timeline-content">
 <div class="timeline-gis-grid">
-<img src="/assets/images/about-gis-1.png" alt="Model GIS pentru analize de mediu">
-<img src="/assets/images/about-gis-2.png" alt="Analiză spațială GIS">
-<img src="/assets/images/about-gis-3.png" alt="Modelare GIS avansată">
+{% include img.html name="about-gis-1" alt="Model GIS pentru analize de mediu" sizes="150px" %}
+{% include img.html name="about-gis-2" alt="Analiză spațială GIS" sizes="150px" %}
+{% include img.html name="about-gis-3" alt="Modelare GIS avansată" sizes="150px" %}
 </div>
 <h3>Tehnologie GIS de ultimă generație</h3>
 <p>Utilizăm cele mai avansate tehnici de modelare GIS, LIDAR și aerofotogrametrie pentru studii de mediu complexe, oferind clienților noștri analize spațiale de excepție și soluții bazate pe date precise.</p>
